@@ -1,0 +1,85 @@
+// ============================================================
+//  ESTE ES EL ÚNICO ARCHIVO QUE TENÉS QUE EDITAR.
+// ============================================================
+
+const SETTINGS = {
+  title: "Fernanda Market",
+  subtitle: "Todo usado y bien cuidado. Si algo te interesa, ¡escribime!",
+  // Número de WhatsApp en formato internacional, solo dígitos (sin + ni espacios).
+  // Dejalo vacío "" para ocultar los botones de WhatsApp.
+  whatsapp: "5491166618461",
+};
+
+// Un bloque por producto. Las fotos van en la carpeta photos/.
+//   name:   qué es
+//   price:  precio en pesos argentinos, solo el número (ej. 150000).
+//           Si no ponés price, se muestra "Consultar precio".
+//   photos: lista de fotos y videos (.mp4) — la primera foto es la portada
+//   note:   opcional, descripción corta (estado, medidas, etc.)
+//   sold:   opcional, poné true cuando ya se vendió
+const PRODUCTS = [
+  {
+    "name": "Bici de Ruta - Trek Madone 5.2 Pro (Talle S)",
+    "photos": [
+      "photos/bici-de-ruta-trek-madone-5-2-pro-talle-s/1.jpg"
+    ]
+  },
+  {
+    "name": "Caloventor Liliana",
+    "price": 45000,
+    "photos": [
+      "photos/caloventor-liliana/1.jpg",
+      "photos/caloventor-liliana/2.jpg",
+      "photos/caloventor-liliana/3.jpg",
+      "photos/caloventor-liliana/4.jpg",
+      "photos/caloventor-liliana/5.jpg"
+    ],
+    "note": "Convector Liliana Convectory: 3 potencias (750 / 1250 / 2000 W) y termostato. Con su caja."
+  },
+  {
+    "name": "Heladera Philco",
+    "price": 300000,
+    "photos": [
+      "photos/heladera-philco/1.jpg",
+      "photos/heladera-philco/2.jpg",
+      "photos/heladera-philco/3.mp4",
+      "photos/heladera-philco/4.jpg",
+      "photos/heladera-philco/5.jpg",
+      "photos/heladera-philco/6.jpg",
+      "photos/heladera-philco/7.jpg",
+      "photos/heladera-philco/8.jpg",
+      "photos/heladera-philco/9.jpg"
+    ],
+    "note": "Con freezer. Modelo PHCT340B: 247 L de heladera + 79 L de freezer, eficiencia energética A."
+  },
+  {
+    "name": "Mesa Ratona",
+    "price": 80000,
+    "photos": [
+      "photos/mesa-ratona/1.jpg",
+      "photos/mesa-ratona/2.jpg",
+      "photos/mesa-ratona/3.jpg",
+      "photos/mesa-ratona/4.jpg"
+    ],
+    "note": "Tapa elevable (queda a altura para comer o trabajar) y espacio de guardado adentro."
+  },
+  {
+    "name": "Microondas Grill Top House",
+    "price": 100000,
+    "photos": [
+      "photos/microondas-grill-top-house/1.jpg",
+      "photos/microondas-grill-top-house/2.jpg",
+      "photos/microondas-grill-top-house/3.jpg",
+      "photos/microondas-grill-top-house/4.jpg"
+    ],
+    "note": "Con grill. 22 litros, 800 W."
+  },
+  {
+    "name": "Rack Organizador",
+    "price": 80000,
+    "photos": [
+      "photos/rack-organizador/1.jpg"
+    ],
+    "note": "Medidas en cm (en la foto): mueble bajo de 136 de largo × 30 de profundidad; torre de 180 de alto × 40 de ancho × 25 de profundidad."
+  },
+];

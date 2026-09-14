@@ -1,0 +1,5 @@
+.DS_Store
+.claude/
+# inbox/ es solo para cargar fotos nuevas en tu compu
+inbox/*
+!inbox/.keep
