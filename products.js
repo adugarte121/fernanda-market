@@ -82,4 +82,36 @@ const PRODUCTS = [
     ],
     "note": "Medidas en cm (en la foto): mueble bajo de 136 de largo × 30 de profundidad; torre de 180 de alto × 40 de ancho × 25 de profundidad."
   },
+  {
+    "name": "Juguera Ken Brown",
+    "price": 70000,
+    "photos": [
+      "photos/juguera-ken-brown/1.jpg",
+      "photos/juguera-ken-brown/2.jpg",
+      "photos/juguera-ken-brown/3.mp4",
+      "photos/juguera-ken-brown/4.jpg",
+      "photos/juguera-ken-brown/5.jpg"
+    ],
+    "note": "2 velocidades. Incluye la jarra para el jugo."
+  },
+  {
+    "name": "Rollers (Talle 35)",
+    "price": 150000,
+    "photos": [
+      "photos/rollers-talle-35/1.jpg",
+      "photos/rollers-talle-35/2.jpg",
+      "photos/rollers-talle-35/3.jpg",
+      "photos/rollers-talle-35/4.jpg"
+    ],
+    "note": "Marca Rollerblade."
+  },
+  {
+    "name": "Ventilador de piso Atma",
+    "price": 50000,
+    "photos": [
+      "photos/ventilador-de-piso-atma/1.jpg",
+      "photos/ventilador-de-piso-atma/2.jpg",
+      "photos/ventilador-de-piso-atma/3.jpg"
+    ]
+  },
 ];
