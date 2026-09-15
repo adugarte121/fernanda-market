@@ -114,4 +114,17 @@ const PRODUCTS = [
       "photos/ventilador-de-piso-atma/3.jpg"
     ]
   },
+  {
+    "name": "Órgano Teclado Casiotone CT-S100",
+    "price": 250000,
+    "photos": [
+      "photos/organo-teclado-casiotone-ct-s100/1.jpg",
+      "photos/organo-teclado-casiotone-ct-s100/2.jpg",
+      "photos/organo-teclado-casiotone-ct-s100/3.jpg",
+      "photos/organo-teclado-casiotone-ct-s100/4.jpg",
+      "photos/organo-teclado-casiotone-ct-s100/5.jpg",
+      "photos/organo-teclado-casiotone-ct-s100/6.mp4"
+    ],
+    "note": "Casio CT-S100. Incluye atril, cargador y manual. Con su caja."
+  },
 ];
