@@ -167,6 +167,7 @@ const PRODUCTS = [
       "photos/combo-escritorio-silla-monitor/8.jpg",
       "photos/combo-escritorio-silla-monitor/9.jpg"
     ],
-    "note": "Los tres juntos: escritorio con cajonera de 4 cajones, monitor curvo Samsung y silla ergonómica gamer con apoyacabezas y apoyabrazos regulables. No incluye la notebook ni los accesorios de las fotos."
+    "note": "Los tres juntos: escritorio con cajonera de 4 cajones, monitor curvo Samsung y silla ergonómica gamer con apoyacabezas y apoyabrazos regulables. No incluye la notebook ni los accesorios de las fotos.",
+    "sold": true
   },
 ];
