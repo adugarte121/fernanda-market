@@ -20,9 +20,14 @@ const SETTINGS = {
 const PRODUCTS = [
   {
     "name": "Bici de Ruta - Trek Madone 5.2 Pro (Talle S)",
+    "price": 1800000,
     "photos": [
-      "photos/bici-de-ruta-trek-madone-5-2-pro-talle-s/1.jpg"
-    ]
+      "photos/bici-de-ruta-trek-madone-5-2-pro-talle-s/1.jpg",
+      "photos/bici-de-ruta-trek-madone-5-2-pro-talle-s/2.jpg",
+      "photos/bici-de-ruta-trek-madone-5-2-pro-talle-s/3.jpg",
+      "photos/bici-de-ruta-trek-madone-5-2-pro-talle-s/4.jpg"
+    ],
+    "note": "Cuadro de carbono Madone, hecho en Waterloo (EE. UU.). Grupo Shimano Ultegra, ruedas Elite. Talle S."
   },
   {
     "name": "Caloventor Liliana",
@@ -50,7 +55,8 @@ const PRODUCTS = [
       "photos/heladera-philco/8.jpg",
       "photos/heladera-philco/9.jpg"
     ],
-    "note": "Con freezer. Modelo PHCT340B: 247 L de heladera + 79 L de freezer, eficiencia energética A."
+    "note": "Con freezer. Modelo PHCT340B: 247 L de heladera + 79 L de freezer, eficiencia energética A.",
+    "sold": true
   },
   {
     "name": "Mesa Ratona",
@@ -61,7 +67,8 @@ const PRODUCTS = [
       "photos/mesa-ratona/3.jpg",
       "photos/mesa-ratona/4.jpg"
     ],
-    "note": "Tapa elevable (queda a altura para comer o trabajar) y espacio de guardado adentro."
+    "note": "Tapa elevable (queda a altura para comer o trabajar) y espacio de guardado adentro.",
+    "sold": true
   },
   {
     "name": "Microondas Grill Top House",
@@ -72,7 +79,8 @@ const PRODUCTS = [
       "photos/microondas-grill-top-house/3.jpg",
       "photos/microondas-grill-top-house/4.jpg"
     ],
-    "note": "Con grill. 22 litros, 800 W."
+    "note": "Con grill. 22 litros, 800 W.",
+    "sold": true
   },
   {
     "name": "Rack Organizador",
@@ -126,5 +134,26 @@ const PRODUCTS = [
       "photos/organo-teclado-casiotone-ct-s100/6.mp4"
     ],
     "note": "Casio CT-S100. Incluye atril, cargador y manual. Con su caja."
+  },
+  {
+    "name": "Cafetera Express CUK",
+    "photos": [
+      "photos/cafetera-express-cuk/1.jpg"
+    ],
+    "note": "Cafetera express con espumador de leche y depósito aparte. Botones para espresso, capuchino, latte y más."
+  },
+  {
+    "name": "Molinillo de café Top House",
+    "photos": [
+      "photos/molinillo-de-cafe-top-house/1.jpg"
+    ],
+    "note": "Molinillo eléctrico de acero inoxidable, con tapa transparente."
+  },
+  {
+    "name": "Sodera sodaburby",
+    "photos": [
+      "photos/sodera-sodaburby/1.jpg"
+    ],
+    "note": "Sodera para hacer agua con gas en casa."
   },
 ];
