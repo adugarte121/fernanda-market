@@ -137,6 +137,7 @@ const PRODUCTS = [
   },
   {
     "name": "Cafetera Express CUK",
+    "price": 160000,
     "photos": [
       "photos/cafetera-express-cuk/1.jpg"
     ],
@@ -144,6 +145,7 @@ const PRODUCTS = [
   },
   {
     "name": "Molinillo de café Top House",
+    "price": 25000,
     "photos": [
       "photos/molinillo-de-cafe-top-house/1.jpg"
     ],
@@ -151,9 +153,10 @@ const PRODUCTS = [
   },
   {
     "name": "Sodera sodaburby",
+    "price": 250000,
     "photos": [
       "photos/sodera-sodaburby/1.jpg"
     ],
-    "note": "Sodera para hacer agua con gas en casa."
+    "note": "Sodera para hacer agua con gas en casa. Incluye 2 botellas."
   },
 ];
