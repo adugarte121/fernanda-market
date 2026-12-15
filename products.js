@@ -137,20 +137,13 @@ const PRODUCTS = [
     "note": "Casio CT-S100. Incluye atril, cargador y manual. Con su caja."
   },
   {
-    "name": "Cafetera Express CUK",
-    "price": 160000,
+    "name": "Combo Cafetera + Molinillo de café",
+    "price": 180000,
     "photos": [
-      "photos/cafetera-express-cuk/1.jpg"
-    ],
-    "note": "Cafetera express con espumador de leche y depósito aparte. Botones para espresso, capuchino, latte y más. Combo con el molinillo: los dos por ARS 180.000."
-  },
-  {
-    "name": "Molinillo de café Top House",
-    "price": 25000,
-    "photos": [
+      "photos/cafetera-express-cuk/1.jpg",
       "photos/molinillo-de-cafe-top-house/1.jpg"
     ],
-    "note": "Molinillo eléctrico de acero inoxidable, con tapa transparente. Combo con la cafetera: los dos por ARS 180.000."
+    "note": "Los dos juntos. Cafetera express CUK con espumador de leche y depósito aparte (espresso, capuchino, latte y más) + molinillo eléctrico Top House de acero inoxidable. Por separado: cafetera ARS 160.000, molinillo ARS 25.000."
   },
   {
     "name": "Sodera sodaburby",
