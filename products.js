@@ -141,7 +141,7 @@ const PRODUCTS = [
     "photos": [
       "photos/cafetera-express-cuk/1.jpg"
     ],
-    "note": "Cafetera express con espumador de leche y depósito aparte. Botones para espresso, capuchino, latte y más."
+    "note": "Cafetera express con espumador de leche y depósito aparte. Botones para espresso, capuchino, latte y más. Combo con el molinillo: los dos por ARS 180.000."
   },
   {
     "name": "Molinillo de café Top House",
@@ -149,7 +149,7 @@ const PRODUCTS = [
     "photos": [
       "photos/molinillo-de-cafe-top-house/1.jpg"
     ],
-    "note": "Molinillo eléctrico de acero inoxidable, con tapa transparente."
+    "note": "Molinillo eléctrico de acero inoxidable, con tapa transparente. Combo con la cafetera: los dos por ARS 180.000."
   },
   {
     "name": "Sodera sodaburby",
