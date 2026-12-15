@@ -153,4 +153,20 @@ const PRODUCTS = [
     ],
     "note": "Sodera para hacer agua con gas en casa. Incluye 2 botellas."
   },
+  {
+    "name": "Combo Escritorio + Silla + Monitor",
+    "price": 500000,
+    "photos": [
+      "photos/combo-escritorio-silla-monitor/1.jpg",
+      "photos/combo-escritorio-silla-monitor/2.jpg",
+      "photos/combo-escritorio-silla-monitor/3.jpg",
+      "photos/combo-escritorio-silla-monitor/4.jpg",
+      "photos/combo-escritorio-silla-monitor/5.jpg",
+      "photos/combo-escritorio-silla-monitor/6.jpg",
+      "photos/combo-escritorio-silla-monitor/7.jpg",
+      "photos/combo-escritorio-silla-monitor/8.jpg",
+      "photos/combo-escritorio-silla-monitor/9.jpg"
+    ],
+    "note": "Los tres juntos: escritorio con cajonera de 4 cajones, monitor curvo Samsung y silla ergonómica gamer con apoyacabezas y apoyabrazos regulables. No incluye la notebook ni los accesorios de las fotos."
+  },
 ];
