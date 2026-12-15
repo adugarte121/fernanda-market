@@ -120,7 +120,8 @@ const PRODUCTS = [
       "photos/ventilador-de-piso-atma/1.jpg",
       "photos/ventilador-de-piso-atma/2.jpg",
       "photos/ventilador-de-piso-atma/3.jpg"
-    ]
+    ],
+    "sold": true
   },
   {
     "name": "Órgano Teclado Casiotone CT-S100",
