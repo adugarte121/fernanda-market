@@ -143,7 +143,8 @@ const PRODUCTS = [
       "photos/cafetera-express-cuk/1.jpg",
       "photos/molinillo-de-cafe-top-house/1.jpg"
     ],
-    "note": "Los dos juntos. Cafetera express CUK con espumador de leche y depósito aparte (espresso, capuchino, latte y más) + molinillo eléctrico Top House de acero inoxidable. Por separado: cafetera ARS 160.000, molinillo ARS 25.000."
+    "note": "Los dos juntos. Cafetera express CUK con espumador de leche y depósito aparte (espresso, capuchino, latte y más) + molinillo eléctrico Top House de acero inoxidable. Por separado: cafetera ARS 160.000, molinillo ARS 25.000.",
+    "sold": true
   },
   {
     "name": "Sodera sodaburby",
