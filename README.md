@@ -12,6 +12,7 @@ add.py         pasa las fotos de inbox/ a photos/, las achica y agrega el produc
 ```
 
 Los precios se muestran en pesos argentinos (ej. `ARS 150.000`). En `products.js` poné solo el número: `price: 150000`.
+Para un precio en dólares agregá `currency: "USD"` al producto (ej. `price: 1100, currency: "USD"` → `USD 1.100`).
 
 ## Agregar productos
 

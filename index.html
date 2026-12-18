@@ -109,10 +109,10 @@
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
   const miles = new Intl.NumberFormat("es-AR", { maximumFractionDigits: 0 });
-  const money = (n) => `ARS ${miles.format(n)}`;
+  const money = (n, cur) => `${cur || "ARS"} ${miles.format(n)}`;
   const isVideo = (src) => /\.(mp4|mov|webm)$/i.test(src);
   // Sin precio (o price: null) = "Consultar"
-  const priceText = (p) => (typeof p.price === "number" ? money(p.price) : "Consultar precio");
+  const priceText = (p) => (typeof p.price === "number" ? money(p.price, p.currency) : "Consultar precio");
   const waLink = (text) => `https://wa.me/${encodeURIComponent(SETTINGS.whatsapp)}?text=${encodeURIComponent(text)}`;
 
   document.title = SETTINGS.title;
@@ -170,7 +170,7 @@
     $("detail").innerHTML = `
       <div class="row"><h2>${esc(p.name)}</h2><span class="price"${p.sold ? ' style="color:var(--sold);text-decoration:none"' : ""}>${p.sold ? "Vendido" : esc(priceText(p))}</span></div>
       ${p.note ? `<p class="note">${esc(p.note)}</p>` : ""}
-      ${SETTINGS.whatsapp && !p.sold ? `<a class="wa" href="${esc(waLink(typeof p.price === "number" ? `¡Hola! ¿Sigue disponible "${p.name}" (${money(p.price)})?` : `¡Hola! Me interesa "${p.name}". ¿Cuánto sale?`))}" target="_blank" rel="noopener">Consultar por WhatsApp</a>` : ""}`;
+      ${SETTINGS.whatsapp && !p.sold ? `<a class="wa" href="${esc(waLink(typeof p.price === "number" ? `¡Hola! ¿Sigue disponible "${p.name}" (${money(p.price, p.currency)})?` : `¡Hola! Me interesa "${p.name}". ¿Cuánto sale?`))}" target="_blank" rel="noopener">Consultar por WhatsApp</a>` : ""}`;
 
     dlg.showModal();
     strip.scrollLeft = 0;

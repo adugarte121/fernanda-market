@@ -12,22 +12,24 @@ const SETTINGS = {
 
 // Un bloque por producto. Las fotos van en la carpeta photos/.
 //   name:   qué es
-//   price:  precio en pesos argentinos, solo el número (ej. 150000).
-//           Si no ponés price, se muestra "Consultar precio".
+//   price:  precio, solo el número (ej. 150000). En pesos argentinos salvo
+//           que pongas currency. Si no ponés price, se muestra "Consultar precio".
+//   currency: opcional, "USD" para mostrar el precio en dólares. Por defecto ARS.
 //   photos: lista de fotos y videos (.mp4) — la primera foto es la portada
 //   note:   opcional, descripción corta (estado, medidas, etc.)
 //   sold:   opcional, poné true cuando ya se vendió
 const PRODUCTS = [
   {
     "name": "Bici de Ruta - Trek Madone 5.2 Pro (Talle S)",
-    "price": 1800000,
+    "price": 1100,
+    "currency": "USD",
     "photos": [
       "photos/bici-de-ruta-trek-madone-5-2-pro-talle-s/1.jpg",
       "photos/bici-de-ruta-trek-madone-5-2-pro-talle-s/2.jpg",
       "photos/bici-de-ruta-trek-madone-5-2-pro-talle-s/3.jpg",
       "photos/bici-de-ruta-trek-madone-5-2-pro-talle-s/4.jpg"
     ],
-    "note": "Cuadro de carbono Madone, hecho en Waterloo (EE. UU.). Grupo Shimano Ultegra, ruedas Elite. Talle S."
+    "note": "Cuadro de carbono Madone, hecho en Waterloo (EE. UU.). Grupo Shimano Ultegra, ruedas Elite. Talle S. Viene con rodillo e inflador."
   },
   {
     "name": "Caloventor Liliana",
